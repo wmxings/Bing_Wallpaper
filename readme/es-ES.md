@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_UHD.jpg)
-[2026-11-28 Puentes a través del tiempo Casco antiguo y río Moldava, Praga, Chequia(© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_UHD.jpg)
-Esta vista otoñal desde el parque de Letná contempla Praga, que creció a orillas del río Moldava, en Chequia. En la imagen de hoy, el río serpentea por el histórico casco antiguo y los distritos de Malá Strana, bajo el puente Mánes, en primer plano. Son muchos los hermosos puentes que cruzan ahora el Moldava, pero durante siglos solo hubo uno: el puente de Carlos, que aparece en segundo lugar empezando por abajo. Sus primeras piedras se colocaron en 1357, durante el reinado de Carlos IV, y hasta 1841 fue la única manera de cruzar el río a pie. Hoy sus arcos de piedra, sus torres góticas y las estatuas que bordean el puente atraen a multitudes, por lo que se aconseja a los turistas llegar al amanecer para hacer las mejores fotografías. O bien pueden seguir hasta el siguiente cruce, el puente de la Legión, menos concurrido y con hermosas vistas del Teatro Nacional, del Castillo de Praga y de su vecino más transitado.
+![](https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_UHD.jpg)
+[2026-11-29 Rozando el mar Puente de Sommarøy visto desde arriba, Tromsø, Noruega(© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_UHD.jpg)
+Iluminado por farolas al cruzar este estrecho tramo del mar de Noruega, el puente de Sommarøy es la única carretera que conduce a la pequeña isla pesquera que comparte su nombre. Desde lejos, con sus playas de arena blanca y sus aguas turquesa, podrías pensar que estás en algún lugar tropical. Pero Sommarøy se encuentra al norte del círculo polar ártico, y las aguas que cruzas son gélidas.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_400x240.jpg "Puentes a través del tiempo") 2026-11-28 | ![](https://www.bing.com/th?id=OHR.FaceCanyon_ES-ES7167229862_400x240.jpg "Cintas grises y doradas") 2026-11-27 | ![](https://www.bing.com/th?id=OHR.RFHilo_ES-ES7516757686_400x240.jpg "Un arcoíris entre la selva") 2026-11-26 |
-| ![](https://www.bing.com/th?id=OHR.SunsetPoint_ES-ES7252349167_400x240.jpg "Centinelas de piedra y nieve") 2026-11-25 | ![](https://www.bing.com/th?id=OHR.CairngormsSquirrel_ES-ES5472061849_400x240.jpg "Preparativos para el invierno") 2026-11-24 | ![](https://www.bing.com/th?id=OHR.FibonacciFern_ES-ES6597098315_400x240.jpg "Geometría en la naturaleza") 2026-11-23 |
-| ![](https://www.bing.com/th?id=OHR.JustaHermitage_ES-ES5920553602_400x240.jpg "Un refugio entre las olas") 2026-11-22 |  |  |
+| ![](https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_400x240.jpg "Rozando el mar") 2026-11-29 | ![](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_400x240.jpg "Puentes a través del tiempo") 2026-11-28 | ![](https://www.bing.com/th?id=OHR.FaceCanyon_ES-ES7167229862_400x240.jpg "Cintas grises y doradas") 2026-11-27 |
+| ![](https://www.bing.com/th?id=OHR.RFHilo_ES-ES7516757686_400x240.jpg "Un arcoíris entre la selva") 2026-11-26 | ![](https://www.bing.com/th?id=OHR.SunsetPoint_ES-ES7252349167_400x240.jpg "Centinelas de piedra y nieve") 2026-11-25 | ![](https://www.bing.com/th?id=OHR.CairngormsSquirrel_ES-ES5472061849_400x240.jpg "Preparativos para el invierno") 2026-11-24 |
+| ![](https://www.bing.com/th?id=OHR.FibonacciFern_ES-ES6597098315_400x240.jpg "Geometría en la naturaleza") 2026-11-23 |  |  |
 
 # History
 [2026-11](../archives/wallpaper/es-ES/w_2026_11.md) | [2026-10](../archives/wallpaper/es-ES/w_2026_10.md) | [2026-09](../archives/wallpaper/es-ES/w_2026_09.md) | [2026-08](../archives/wallpaper/es-ES/w_2026_08.md) | [2026-07](../archives/wallpaper/es-ES/w_2026_07.md) | [2026-06](../archives/wallpaper/es-ES/w_2026_06.md) | [2026-05](../archives/wallpaper/es-ES/w_2026_05.md) | [2026-04](../archives/wallpaper/es-ES/w_2026_04.md) | [2026-03](../archives/wallpaper/es-ES/w_2026_03.md) | [2026-02](../archives/wallpaper/es-ES/w_2026_02.md) | [2026-01](../archives/wallpaper/es-ES/w_2026_01.md)
