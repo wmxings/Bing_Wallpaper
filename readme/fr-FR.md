@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg)
-[2026-11-29 Effleurant la mer Pont de Sommarøy vue du ciel, Tromso, Norvège(© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg)
-Éclairé par des lampadaires, le pont de Sommarøy enjambe ce bras étroit de la mer de Norvège et est la seule voie d’accès à la petite île de pêcheurs du même nom. Avec ses plages de sable blanc et ses eaux turquoise, on se croirait sous les tropiques. Mais Sommarøy se trouve au nord du cercle polaire arctique. Des eaux glacées l’entourent.
+![](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg)
+[2026-11-30 Géologie en mouvement Le Quiraing, Trotternish, Île de Skye, Écosse(© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg)
+Nous vous invitons aujourd’hui à contempler l'un des paysages les plus singuliers d'Écosse. Il y a des millions d'années sur l'île de Skye, des couches de lave se sont déposées sur les sols d'argile et de roches tendres, avant de glisser progressivement vers la mer. Ce phénomène a donné naissance à des formations rocheuses déchiquetées le long de la péninsule de Trotternish, au nord de l'île de Skye.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_400x240.jpg "Effleurant la mer") 2026-11-29 | ![](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_400x240.jpg "De pont en pont") 2026-11-28 | ![](https://www.bing.com/th?id=OHR.FaceCanyon_FR-FR9763207069_400x240.jpg "Rubans gris et or") 2026-11-27 |
-| ![](https://www.bing.com/th?id=OHR.RFHilo_FR-FR7467471346_400x240.jpg "Là où tombent les arcs-en-ciel") 2026-11-26 | ![](https://www.bing.com/th?id=OHR.SunsetPoint_FR-FR4616557781_400x240.jpg "Cheminées de fées enneigées") 2026-11-25 | ![](https://www.bing.com/th?id=OHR.CairngormsSquirrel_FR-FR2394488770_400x240.jpg "Camouflage d'automne") 2026-11-24 |
-| ![](https://www.bing.com/th?id=OHR.FibonacciFern_FR-FR6204076819_400x240.jpg "Géométrie au naturel") 2026-11-23 |  |  |
+| ![](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_400x240.jpg "Géologie en mouvement") 2026-11-30 | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_400x240.jpg "Effleurant la mer") 2026-11-29 | ![](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_400x240.jpg "De pont en pont") 2026-11-28 |
+| ![](https://www.bing.com/th?id=OHR.FaceCanyon_FR-FR9763207069_400x240.jpg "Rubans gris et or") 2026-11-27 | ![](https://www.bing.com/th?id=OHR.RFHilo_FR-FR7467471346_400x240.jpg "Là où tombent les arcs-en-ciel") 2026-11-26 | ![](https://www.bing.com/th?id=OHR.SunsetPoint_FR-FR4616557781_400x240.jpg "Cheminées de fées enneigées") 2026-11-25 |
+| ![](https://www.bing.com/th?id=OHR.CairngormsSquirrel_FR-FR2394488770_400x240.jpg "Camouflage d'automne") 2026-11-24 |  |  |
 
 # History
 [2026-11](../archives/wallpaper/fr-FR/w_2026_11.md) | [2026-10](../archives/wallpaper/fr-FR/w_2026_10.md) | [2026-09](../archives/wallpaper/fr-FR/w_2026_09.md) | [2026-08](../archives/wallpaper/fr-FR/w_2026_08.md) | [2026-07](../archives/wallpaper/fr-FR/w_2026_07.md) | [2026-06](../archives/wallpaper/fr-FR/w_2026_06.md) | [2026-05](../archives/wallpaper/fr-FR/w_2026_05.md) | [2026-04](../archives/wallpaper/fr-FR/w_2026_04.md) | [2026-03](../archives/wallpaper/fr-FR/w_2026_03.md) | [2026-02](../archives/wallpaper/fr-FR/w_2026_02.md) | [2026-01](../archives/wallpaper/fr-FR/w_2026_01.md)
