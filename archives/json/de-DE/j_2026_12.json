@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-02",
+    "head_line": "Morgendämmerung über Valletta",
+    "title": "Die Altstadt von Valletta, Malta",
+    "copyright": "© RudyBalasko/Getty Images",
+    "desc": "Die Festungsstadt Valletta thront über der Küste Maltas, geschützt durch die hoch aus dem Mittelmeer ragende, imposante Stadtmauer. Gegründet wurde die befestigte Stadt von den damaligen Herrschern, den Rittern des Johanniterordens, im Jahr 1566. Ein Jahr, nachdem der Inselstaat vom Osmanischen Reich belagert worden war, sollte sie künftige Invasionen abwehren.",
+    "image_url": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg",
+    "preview_url": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_400x240.jpg",
+    "main_text": "",
+    "sizes": {
+      "UHD": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg",
+      "1920x1200": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1920x1200.jpg",
+      "1920x1080": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1920x1080.jpg",
+      "1080x1920": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1080x1920.jpg",
+      "1366x768": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1366x768.jpg",
+      "1280x768": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1280x768.jpg",
+      "1024x768": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_1024x768.jpg",
+      "800x600": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_800x600.jpg",
+      "800x480": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_800x480.jpg",
+      "768x1280": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_768x1280.jpg",
+      "720x1280": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_720x1280.jpg",
+      "640x480": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_640x480.jpg",
+      "480x800": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_480x800.jpg",
+      "400x240": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_400x240.jpg",
+      "320x240": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_320x240.jpg",
+      "240x320": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_240x320.jpg"
+    }
+  },
+  {
     "date": "2026-12-01",
     "head_line": "Kaiserliches Reich",
     "title": "Kaiserpinguine, Königin-Maud-Land, Antarktis",
