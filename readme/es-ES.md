@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg)
-[2026-12-03 Raíces en la historia Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India(© Vincent Grafhorst/Minden Pictures)](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_UHD.jpg)
-En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.
+![](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg)
+[2026-12-04 Un lugar duradero para la vida salvaje Hembra de guepardo y su cría, Samburu, Kenia(© Andy Rouse/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_UHD.jpg)
+Como los animales terrestres más rápidos del mundo, los guepardos están hechos para la velocidad. Su cuerpo esbelto, sus garras semirretráctiles y sus largas patas y cola les ayudan con el equilibrio, la tracción y los giros bruscos. Pueden acelerar de 0 a 97 km/h en solo unos segundos, más rápido que muchos coches deportivos. Los guepardos no rugen: se comunican mediante chirridos, ronroneos, gruñidos y gañidos, y se les puede oír a kilómetros de distancia. Por muy extraordinarios que sean, también son uno de los grandes felinos más amenazados del mundo.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_400x240.jpg "Raíces en la historia") 2026-12-03 | ![](https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_400x240.jpg "Amanecer sobre La Valeta") 2026-12-02 | ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_400x240.jpg "El hogar de los emperadores") 2026-12-01 |
-| ![](https://www.bing.com/th?id=OHR.QuiraingSkye_ES-ES0028590333_400x240.jpg "El paisaje deslizante de Skye") 2026-11-30 | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_400x240.jpg "Rozando el mar") 2026-11-29 | ![](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_400x240.jpg "Puentes a través del tiempo") 2026-11-28 |
-| ![](https://www.bing.com/th?id=OHR.FaceCanyon_ES-ES7167229862_400x240.jpg "Cintas grises y doradas") 2026-11-27 |  |  |
+| ![](https://www.bing.com/th?id=OHR.CheetahLove_ES-ES7886653547_400x240.jpg "Un lugar duradero para la vida salvaje") 2026-12-04 | ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_ES-ES7672672064_400x240.jpg "Raíces en la historia") 2026-12-03 | ![](https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_400x240.jpg "Amanecer sobre La Valeta") 2026-12-02 |
+| ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_400x240.jpg "El hogar de los emperadores") 2026-12-01 | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_ES-ES0028590333_400x240.jpg "El paisaje deslizante de Skye") 2026-11-30 | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_400x240.jpg "Rozando el mar") 2026-11-29 |
+| ![](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_400x240.jpg "Puentes a través del tiempo") 2026-11-28 |  |  |
 
 # History
 [2026-12](../archives/wallpaper/es-ES/w_2026_12.md) | [2026-11](../archives/wallpaper/es-ES/w_2026_11.md) | [2026-10](../archives/wallpaper/es-ES/w_2026_10.md) | [2026-09](../archives/wallpaper/es-ES/w_2026_09.md) | [2026-08](../archives/wallpaper/es-ES/w_2026_08.md) | [2026-07](../archives/wallpaper/es-ES/w_2026_07.md) | [2026-06](../archives/wallpaper/es-ES/w_2026_06.md) | [2026-05](../archives/wallpaper/es-ES/w_2026_05.md) | [2026-04](../archives/wallpaper/es-ES/w_2026_04.md) | [2026-03](../archives/wallpaper/es-ES/w_2026_03.md) | [2026-02](../archives/wallpaper/es-ES/w_2026_02.md) | [2026-01](../archives/wallpaper/es-ES/w_2026_01.md)
