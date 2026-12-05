@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-06",
+    "head_line": "Millénaire d'une nation",
+    "title": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie",
+    "copyright": "© ZoltanGabor/Getty Images",
+    "desc": "Perché au-dessus du Danube, le Bastion des Pêcheurs offre une vue imprenable sur Budapest depuis le quartier historique du château de Buda, inscrit au patrimoine mondial de l’UNESCO. Construit entre 1895 et 1902 pour marquer le millénaire de l’État hongrois, cet édifice de style médiévale comporte sept tours symbolisant les chefs magyars associés à la fondation de la Hongrie en 895.",
+    "image_url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg",
+    "preview_url": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_400x240.jpg",
+    "main_text": "",
+    "sizes": {
+      "UHD": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg",
+      "1920x1200": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1920x1200.jpg",
+      "1920x1080": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1920x1080.jpg",
+      "1080x1920": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1080x1920.jpg",
+      "1366x768": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1366x768.jpg",
+      "1280x768": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1280x768.jpg",
+      "1024x768": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_1024x768.jpg",
+      "800x600": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_800x600.jpg",
+      "800x480": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_800x480.jpg",
+      "768x1280": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_768x1280.jpg",
+      "720x1280": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_720x1280.jpg",
+      "640x480": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_640x480.jpg",
+      "480x800": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_480x800.jpg",
+      "400x240": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_400x240.jpg",
+      "320x240": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_320x240.jpg",
+      "240x320": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_240x320.jpg"
+    }
+  },
+  {
     "date": "2026-12-05",
     "head_line": "Entre plage et mangrove",
     "title": "Mangroves sur l’île de Sanibel, Floride, États-Unis",
