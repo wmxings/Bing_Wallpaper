@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-07",
+    "head_line": "Beauty in Banff",
+    "title": "Moraine Lake, Banff National Park, Canada",
+    "copyright": "© sara_winter/Getty Images",
+    "desc": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Nestled in the Valley of the Ten Peaks, the lake owes its turquoise colour to the fine rock particles suspended in its glacial meltwater. They scatter the sunlight when it hits, reflecting blue-green wavelengths. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies.",
+    "image_url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg",
+    "preview_url": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_400x240.jpg",
+    "main_text": "",
+    "sizes": {
+      "UHD": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_UHD.jpg",
+      "1920x1200": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1200.jpg",
+      "1920x1080": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1080.jpg",
+      "1080x1920": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1080x1920.jpg",
+      "1366x768": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1366x768.jpg",
+      "1280x768": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1280x768.jpg",
+      "1024x768": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_1024x768.jpg",
+      "800x600": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_800x600.jpg",
+      "800x480": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_800x480.jpg",
+      "768x1280": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_768x1280.jpg",
+      "720x1280": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_720x1280.jpg",
+      "640x480": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_640x480.jpg",
+      "480x800": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_480x800.jpg",
+      "400x240": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_400x240.jpg",
+      "320x240": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_320x240.jpg",
+      "240x320": "https://www.bing.com/th?id=OHR.BNPsunrise_EN-IN9408285419_240x320.jpg"
+    }
+  },
+  {
     "date": "2026-12-06",
     "head_line": "Storybook panorama",
     "title": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary",
