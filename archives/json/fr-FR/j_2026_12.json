@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-13",
+    "head_line": "Petit mais robuste",
+    "title": "Chevaux islandais au coucher de soleil",
+    "copyright": "© Jude Limage/Getty Images",
+    "desc": "Ces chevaux islandais affrontent le froid avec aisance. Leur pelage épais et leur constitution robuste leur permettent de résister aux vents violents et aux tempêtes de neige de l’Islande. Grâce à leur pied sûr, ils se frayent un chemin sur des terrains difficiles pour transporter leurs cavaliers à travers les champs de lave et les vallées des hautes terres islandaises.",
+    "image_url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg",
+    "preview_url": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_400x240.jpg",
+    "main_text": "Pour préserver la race, l'Islande a interdit l'importation d'autres chevaux en 982.",
+    "sizes": {
+      "UHD": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg",
+      "1920x1200": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1920x1200.jpg",
+      "1920x1080": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1920x1080.jpg",
+      "1080x1920": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1080x1920.jpg",
+      "1366x768": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1366x768.jpg",
+      "1280x768": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1280x768.jpg",
+      "1024x768": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_1024x768.jpg",
+      "800x600": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_800x600.jpg",
+      "800x480": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_800x480.jpg",
+      "768x1280": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_768x1280.jpg",
+      "720x1280": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_720x1280.jpg",
+      "640x480": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_640x480.jpg",
+      "480x800": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_480x800.jpg",
+      "400x240": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_400x240.jpg",
+      "320x240": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_320x240.jpg",
+      "240x320": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_240x320.jpg"
+    }
+  },
+  {
     "date": "2026-12-12",
     "head_line": "L'incontournable des fêtes de fin d'année",
     "title": "Poinsettia, l’étoile de Noël",
