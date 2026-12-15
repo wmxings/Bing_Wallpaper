@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)
-[2026-12-13 Small but sturdy Icelandic horses at sunset(© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)
-As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.
+![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)
+[2026-12-14 Birdwatchers assemble! Common redpoll perched in alder during a snowstorm in New York(© Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)
+Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. These small winter finches arrive across Canada and the northern US in large flocks some years, when food is scarce further north. They can be spotted at backyard birdfeeders and are one of hundreds of species tracked by eagle-eyed birdwatchers during the Audubon Christmas Bird Count, which starts today.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_400x240.jpg "Small but sturdy") 2026-12-13 | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_400x240.jpg "Hailing a holiday favorite") 2026-12-12 | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_400x240.jpg "Celebrating nature's giants") 2026-12-11 |
-| ![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_400x240.jpg "Breath of the wild") 2026-12-10 | ![](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_400x240.jpg "The golden glow of history") 2026-12-09 | ![](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_400x240.jpg "Dance of the Northern Lights") 2026-12-08 |
-| ![](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_400x240.jpg "A day of infamy") 2026-12-07 |  |  |
+| ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_400x240.jpg "Birdwatchers assemble!") 2026-12-14 | ![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_400x240.jpg "Small but sturdy") 2026-12-13 | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_400x240.jpg "Hailing a holiday favorite") 2026-12-12 |
+| ![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_400x240.jpg "Celebrating nature's giants") 2026-12-11 | ![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_400x240.jpg "Breath of the wild") 2026-12-10 | ![](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_400x240.jpg "The golden glow of history") 2026-12-09 |
+| ![](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_400x240.jpg "Dance of the Northern Lights") 2026-12-08 |  |  |
 
 # History
 [2026-12](../archives/wallpaper/en-US/w_2026_12.md) | [2026-11](../archives/wallpaper/en-US/w_2026_11.md) | [2026-10](../archives/wallpaper/en-US/w_2026_10.md) | [2026-09](../archives/wallpaper/en-US/w_2026_09.md) | [2026-08](../archives/wallpaper/en-US/w_2026_08.md) | [2026-07](../archives/wallpaper/en-US/w_2026_07.md) | [2026-06](../archives/wallpaper/en-US/w_2026_06.md) | [2026-05](../archives/wallpaper/en-US/w_2026_05.md) | [2026-04](../archives/wallpaper/en-US/w_2026_04.md) | [2026-03](../archives/wallpaper/en-US/w_2026_03.md) | [2026-02](../archives/wallpaper/en-US/w_2026_02.md) | [2026-01](../archives/wallpaper/en-US/w_2026_01.md)
