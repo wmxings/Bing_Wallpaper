@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_UHD.jpg)
-[2026-12-20 La notte polare si colora Aurora boreale su Hamnøy, Norvegia(© Piotr Krzeslak/Shutterstock)](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_UHD.jpg)
-Nastri di luce verde danzano nel cielo delle isole Lofoten, in Norvegia, illuminando il villaggio di Hamnøy, incastonato tra vette innevate e gelide acque scure. Sulla costa ghiacciata risaltano i “rorbuer”, i tradizionali rifugi rossi dei pescatori, testimonianza di un legame secolare tra uomo e mare. Nel periodo a cavallo del solstizio d'inverno, sulle isole cala la notte polare, con il sole che si nasconde per alcune settimane dietro l'orizzonte. Mentre l'aurora boreale illumina il cielo notturno, al crepuscolo il paesaggio si scalda di colori, regalando un suggestivo spettacolo di luci.
+![](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg)
+[2026-12-21 Luci nella notte più lunga Ponte dei Diciassette Archi, lago Kunming, Palazzo d’Estate di Pechino, Cina(© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg)
+Costruito nel 1750 durante la dinastia Qing, il Ponte dei Diciassette Archi, nel Palazzo d'Estate di Pechino, collega l'isola di Nanhu alla sponda orientale del lago Kunming. Lungo i suoi 150 metri, centinaia di leoni scolpiti nella pietra proteggono simbolicamente il luogo dagli spiriti maligni. Tra novembre e gennaio, il ponte regala ad ogni tramonto uno spettacolo suggestivo, particolarmente intenso nel giorno del solstizio d'inverno: i raggi del sole attraversano perfettamente le arcate, illuminandole di riflessi dorati e creando lo straordinario effetto luminoso immortalato nell'immagine di oggi.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_400x240.jpg "La notte polare si colora") 2026-12-20 | ![](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_400x240.jpg "Inverno in bianco e nero") 2026-12-19 | ![](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_400x240.jpg "Un mare di luci") 2026-12-18 |
-| ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_400x240.jpg "Rotaie da sogno") 2026-12-17 | ![](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_400x240.jpg "I colori caldi della neve") 2026-12-16 | ![](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_400x240.jpg "La Foresta Nera cambia colore") 2026-12-15 |
-| ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_IT-IT1306677020_400x240.jpg "Un istante da birdwatching") 2026-12-14 |  |  |
+| ![](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_400x240.jpg "Luci nella notte più lunga") 2026-12-21 | ![](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_400x240.jpg "La notte polare si colora") 2026-12-20 | ![](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_400x240.jpg "Inverno in bianco e nero") 2026-12-19 |
+| ![](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_400x240.jpg "Un mare di luci") 2026-12-18 | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_400x240.jpg "Rotaie da sogno") 2026-12-17 | ![](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_400x240.jpg "I colori caldi della neve") 2026-12-16 |
+| ![](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_400x240.jpg "La Foresta Nera cambia colore") 2026-12-15 |  |  |
 
 # History
 [2026-12](../archives/wallpaper/it-IT/w_2026_12.md) | [2026-11](../archives/wallpaper/it-IT/w_2026_11.md) | [2026-10](../archives/wallpaper/it-IT/w_2026_10.md) | [2026-09](../archives/wallpaper/it-IT/w_2026_09.md) | [2026-08](../archives/wallpaper/it-IT/w_2026_08.md) | [2026-07](../archives/wallpaper/it-IT/w_2026_07.md) | [2026-06](../archives/wallpaper/it-IT/w_2026_06.md) | [2026-05](../archives/wallpaper/it-IT/w_2026_05.md) | [2026-04](../archives/wallpaper/it-IT/w_2026_04.md) | [2026-03](../archives/wallpaper/it-IT/w_2026_03.md) | [2026-02](../archives/wallpaper/it-IT/w_2026_02.md) | [2026-01](../archives/wallpaper/it-IT/w_2026_01.md)
