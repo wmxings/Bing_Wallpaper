@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg)
-[2026-12-21 Luci nella notte più lunga Ponte dei Diciassette Archi, lago Kunming, Palazzo d’Estate di Pechino, Cina(© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_UHD.jpg)
-Costruito nel 1750 durante la dinastia Qing, il Ponte dei Diciassette Archi, nel Palazzo d'Estate di Pechino, collega l'isola di Nanhu alla sponda orientale del lago Kunming. Lungo i suoi 150 metri, centinaia di leoni scolpiti nella pietra proteggono simbolicamente il luogo dagli spiriti maligni. Tra novembre e gennaio, il ponte regala ad ogni tramonto uno spettacolo suggestivo, particolarmente intenso nel giorno del solstizio d'inverno: i raggi del sole attraversano perfettamente le arcate, illuminandole di riflessi dorati e creando lo straordinario effetto luminoso immortalato nell'immagine di oggi.
+![](https://www.bing.com/th?id=OHR.HolidayNeddick_IT-IT6472449638_UHD.jpg)
+[2026-12-22 Il faro che illumina le feste Luci di Natale sul faro di Cape Neddick, York, Maine, USA(© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_IT-IT6472449638_UHD.jpg)
+Sulla costa innevata del Maine, il faro di Cape Neddick risplende di magia natalizia, con la torre e la casa del guardiano illuminate per le feste. Costruito su un isolotto roccioso al largo di York e conosciuto anche come "Nubble Light", è dal 1879 uno dei 65 fari dello Stato a guidare i naviganti lungo la costa atlantica. Ogni anno, durante le festività, migliaia di luci scintillanti trasformano questo amato simbolo del Maine, inaccessibile al pubblico, in un suggestivo scenario natalizio da cartolina.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_400x240.jpg "Luci nella notte più lunga") 2026-12-21 | ![](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_400x240.jpg "La notte polare si colora") 2026-12-20 | ![](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_400x240.jpg "Inverno in bianco e nero") 2026-12-19 |
-| ![](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_400x240.jpg "Un mare di luci") 2026-12-18 | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_400x240.jpg "Rotaie da sogno") 2026-12-17 | ![](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_400x240.jpg "I colori caldi della neve") 2026-12-16 |
-| ![](https://www.bing.com/th?id=OHR.BlackForest_IT-IT2541860578_400x240.jpg "La Foresta Nera cambia colore") 2026-12-15 |  |  |
+| ![](https://www.bing.com/th?id=OHR.HolidayNeddick_IT-IT6472449638_400x240.jpg "Il faro che illumina le feste") 2026-12-22 | ![](https://www.bing.com/th?id=OHR.KunmingSolstice_IT-IT5904753780_400x240.jpg "Luci nella notte più lunga") 2026-12-21 | ![](https://www.bing.com/th?id=OHR.Hamnoy_IT-IT5137714193_400x240.jpg "La notte polare si colora") 2026-12-20 |
+| ![](https://www.bing.com/th?id=OHR.Ailuropoda_IT-IT2555328599_400x240.jpg "Inverno in bianco e nero") 2026-12-19 | ![](https://www.bing.com/th?id=OHR.PortoVenere_IT-IT5722217521_400x240.jpg "Un mare di luci") 2026-12-18 | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_IT-IT8752766741_400x240.jpg "Rotaie da sogno") 2026-12-17 |
+| ![](https://www.bing.com/th?id=OHR.Pokljuka_IT-IT8423751821_400x240.jpg "I colori caldi della neve") 2026-12-16 |  |  |
 
 # History
 [2026-12](../archives/wallpaper/it-IT/w_2026_12.md) | [2026-11](../archives/wallpaper/it-IT/w_2026_11.md) | [2026-10](../archives/wallpaper/it-IT/w_2026_10.md) | [2026-09](../archives/wallpaper/it-IT/w_2026_09.md) | [2026-08](../archives/wallpaper/it-IT/w_2026_08.md) | [2026-07](../archives/wallpaper/it-IT/w_2026_07.md) | [2026-06](../archives/wallpaper/it-IT/w_2026_06.md) | [2026-05](../archives/wallpaper/it-IT/w_2026_05.md) | [2026-04](../archives/wallpaper/it-IT/w_2026_04.md) | [2026-03](../archives/wallpaper/it-IT/w_2026_03.md) | [2026-02](../archives/wallpaper/it-IT/w_2026_02.md) | [2026-01](../archives/wallpaper/it-IT/w_2026_01.md)
