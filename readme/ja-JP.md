@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_UHD.jpg)
-[2027-01-01 新年はのんびりスタート 木の上で休むライオンたち、セレンゲティ国立公園、タンザニア(© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_UHD.jpg)
-サバンナの王者ライオンも、ときにはのんびり休む時間が必要です。タンザニアのセレンゲティ国立公園では、普段は地上で過ごすライオンたちが、木の上でくつろぐ姿も見られます。虫を避けたり、高い場所から獲物を探したりするほか、写真のように木の上で昼寝をすることもあります。なかには、1本のアカシアの木で12頭ものライオンが一緒に休んでいたという目撃例もあります。新年の始まりをゆっくり過ごすのもいいですね。ライオンたちを見習って、のんびり体を休めながら、新しい一年に向けて元気を蓄えてみませんか。
+![](https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg)
+[2027-01-02 湖面に映るアルプスの峰々 シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス(© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg)
+フランスのシャモニーにあるシェズリー湖では、モンブラン山群の険しい峰々が鏡のような湖面に映り込んでいます。アルプス山脈の一部であるこの山群は、フランス、イタリア、スイスの3か国にまたがり、その名は標高約4,800mの最高峰モンブランに由来しています。ロープウェイやハイキングコースを利用すれば、シェズリー湖周辺の高台からの眺めをはじめ、さまざまな角度から雄大な山々の景色を楽しめます。晴れて風の穏やかな日には、写真のように、山並みが澄んだ湖面に美しく映し出されます。
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_400x240.jpg "新年はのんびりスタート") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_JA-JP4365105791_400x240.jpg "2026年、ありがとう！") 2026-12-31 | ![](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_400x240.jpg "天空にそびえる城塞") 2026-12-30 |
-| ![](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_400x240.jpg "緑に包まれたチョコレートヒルズ") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_400x240.jpg "砂岩に刻まれた芸術") 2026-12-28 | ![](https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_400x240.jpg "巨大な氷山が生まれる場所") 2026-12-27 |
-| ![](https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_400x240.jpg "冬の澄んだ空気を感じて") 2026-12-26 |  |  |
+| ![](https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_400x240.jpg "湖面に映るアルプスの峰々") 2027-01-02 | ![](https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_400x240.jpg "新年はのんびりスタート") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_JA-JP4365105791_400x240.jpg "2026年、ありがとう！") 2026-12-31 |
+| ![](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_400x240.jpg "天空にそびえる城塞") 2026-12-30 | ![](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_400x240.jpg "緑に包まれたチョコレートヒルズ") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_400x240.jpg "砂岩に刻まれた芸術") 2026-12-28 |
+| ![](https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_400x240.jpg "巨大な氷山が生まれる場所") 2026-12-27 |  |  |
 
 # History
 [2027-01](../archives/wallpaper/ja-JP/w_2027_01.md)
