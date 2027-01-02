@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg)
-[2027-01-01 Sestas de Ano Novo Leões descansando em uma árvore, Parque Nacional do Serengeti, Tanzânia(© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_UHD.jpg)
-Os leões podem reinar na savana, mas até esses grandes felinos precisam de um tempo para descansar e recarregar as energias. Embora passem a maior parte do tempo no chão, os leões do Parque Nacional do Serengeti também são bons escaladores. Seja para escapar de insetos que picam, encontrar um ponto privilegiado para observar as presas ou trocar os rugidos pelos roncos, como o grupo de leões da imagem de hoje, é comum ver leões descansando nas copas das árvores por todo o Serengeti. Turistas já avistaram até 12 leões descansando juntos em uma única acácia. Se o seu dia de Ano-Novo estiver igualmente tranquilo, saiba que você está em boa companhia. Às vezes, a melhor maneira de começar de novo é desacelerar, ficar confortável e recarregar as energias para as aventuras que o novo ano trouxer.
+![](https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_UHD.jpg)
+[2027-01-02 Erga-se e reflita Maciço do Mont Blanc refletido nos Lagos de Chéserys, Chamonix, Alta Saboia, França(© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_UHD.jpg)
+Como um espelho natural, as águas dos Lacs des Chéserys refletem os picos recortados do maciço do Mont Blanc, acima de Chamonix, na França. Parte dos Alpes, o maciço se estende pelas fronteiras da França, Itália e Suíça e recebe o nome do Mont Blanc, seu pico mais alto, com cerca de 4.807 metros de altitude. Teleféricos e trilhas oferecem aos visitantes diferentes maneiras de apreciar a beleza da paisagem, incluindo vistas de grande altitude a partir dos lagos de Chéserys. Em um dia claro e sem vento, suas águas transformam o contorno das montanhas em um reflexo cintilante, como mostra a imagem de hoje.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_400x240.jpg "Sestas de Ano Novo") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_PT-BR2636715556_400x240.jpg "Tchau, 2026!") 2026-12-31 | ![](https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_400x240.jpg "Uma fortaleza no céu") 2026-12-30 |
-| ![](https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_400x240.jpg "Um pouco das Colinas de Chocolate") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_PT-BR1907512131_400x240.jpg "Esculpido em arenito") 2026-12-28 | ![](https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_400x240.jpg "Onde nascem os icebergs") 2026-12-27 |
-| ![](https://www.bing.com/th?id=OHR.DerbyshireSnow_PT-BR9872156755_400x240.jpg "Um sopro de ar fresco") 2026-12-26 |  |  |
+| ![](https://www.bing.com/th?id=OHR.BlancMassif_PT-BR3128135473_400x240.jpg "Erga-se e reflita") 2027-01-02 | ![](https://www.bing.com/th?id=OHR.TreeLions_PT-BR5229932422_400x240.jpg "Sestas de Ano Novo") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_PT-BR2636715556_400x240.jpg "Tchau, 2026!") 2026-12-31 |
+| ![](https://www.bing.com/th?id=OHR.CastleCalascio_PT-BR2344044828_400x240.jpg "Uma fortaleza no céu") 2026-12-30 | ![](https://www.bing.com/th?id=OHR.BoholHills_PT-BR4784058325_400x240.jpg "Um pouco das Colinas de Chocolate") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_PT-BR1907512131_400x240.jpg "Esculpido em arenito") 2026-12-28 |
+| ![](https://www.bing.com/th?id=OHR.GreenlandAurora_PT-BR0357343382_400x240.jpg "Onde nascem os icebergs") 2026-12-27 |  |  |
 
 # History
 [2027-01](../archives/wallpaper/pt-BR/w_2027_01.md)
