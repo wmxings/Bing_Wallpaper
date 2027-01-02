@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)
-[2027-01-01 New Year naps Lions resting in a tree, Serengeti National Park, Tanzania(© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)
-Lions may rule the savanna, but even these big cats need some time to rest and recharge. Although most of their time is spent on the ground, lions in Serengeti National Park are also capable climbers. Whether they're seeking refuge from biting insects, gaining a vantage point to watch prey, or trading their roars for snores like the pride in today's image, lions are often seen in treetops across the Serengeti. Tourists have seen up to 12 lions resting together in a single acacia tree. If your New Year's Day looks similarly laid-back, consider yourself in good company. Sometimes the best way to start fresh is to slow down, get comfortable, and recharge for whatever adventures the new year brings.
+![](https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg)
+[2027-01-02 Stand tall and reflect Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France(© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg)
+A natural mirror, the waters of Lacs des Chéserys reflect the jagged peaks of the Mont Blanc massif above Chamonix, France. Part of the Alps, the massif stretches across the borders of France, Italy, and Switzerland and takes its name from Mont Blanc, the range's highest peak at about 15,770 feet. Cable cars and hiking trails offer visitors different ways to take in the landscape's beauty, including high-altitude views from the Chéserys lakes. On a clear, calm day, the waters turn the mountain skyline into a glistening reflection, as seen in today's image.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_400x240.jpg "New Year naps") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_400x240.jpg "Goodbye 2026!") 2026-12-31 | ![](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_400x240.jpg "A fortress in the sky") 2026-12-30 |
-| ![](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_400x240.jpg "A taste of the Chocolate Hills") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_400x240.jpg "Carved in sandstone") 2026-12-28 | ![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_400x240.jpg "Where icebergs are born") 2026-12-27 |
-| ![](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_400x240.jpg "A breath of fresh air") 2026-12-26 |  |  |
+| ![](https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_400x240.jpg "Stand tall and reflect") 2027-01-02 | ![](https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_400x240.jpg "New Year naps") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_400x240.jpg "Goodbye 2026!") 2026-12-31 |
+| ![](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_400x240.jpg "A fortress in the sky") 2026-12-30 | ![](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_400x240.jpg "A taste of the Chocolate Hills") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_400x240.jpg "Carved in sandstone") 2026-12-28 |
+| ![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_400x240.jpg "Where icebergs are born") 2026-12-27 |  |  |
 
 # History
 [2027-01](../archives/wallpaper/en-US/w_2027_01.md)

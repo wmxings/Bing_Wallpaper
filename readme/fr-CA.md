@@ -1,16 +1,16 @@
 [Home](../README.md) | [中文](zh-CN.md) | [English (US)](en-US.md) | [Deutsch](de-DE.md) | [English (CA)](en-CA.md) | [English (GB)](en-GB.md) | [English (IN)](en-IN.md) | [Español](es-ES.md) | [Français (CA)](fr-CA.md) | [Français (FR)](fr-FR.md) | [Italiano](it-IT.md) | [日本語](ja-JP.md) | [Português](pt-BR.md)
 
 # Latest Wallpaper
-![](https://www.bing.com/th?id=OHR.TreeLions_FR-CA0433981926_UHD.jpg)
-[2027-01-01 Sieste du Nouvel An Lions au repos dans un arbre, parc national du Serengeti, Tanzanie(© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_FR-CA0433981926_UHD.jpg)
-Les lions règnent peut-être sur la savane, mais même ces grands félins ont besoin de temps pour se reposer et reprendre des forces. Bien qu’ils passent la majeure partie de leur vie au sol, les lions du parc national du Serengeti sont aussi d’habiles grimpeurs. Qu’ils cherchent à échapper aux insectes piqueurs, à profiter d’un point d’observation pour repérer leurs proies ou simplement à troquer leurs rugissements contre une sieste comme ceux de notre image du jour, on les aperçoit souvent dans les arbres du Serengeti. Des visiteurs ont même observé jusqu’à douze lions reposant dans un même acacia. Si votre journée du Nouvel An est tout aussi tranquille, vous êtes en bonne compagnie. Après tout, la meilleure façon de commencer l’année consiste parfois à ralentir, à se mettre à l’aise et à refaire le plein d’énergie pour les aventures à venir.
+![](https://www.bing.com/th?id=OHR.BlancMassif_FR-CA5212584900_UHD.jpg)
+[2027-01-02 Entre grandeur et reflets Massif du Mont-Blanc se reflétant dans les lacs des Chéserys, Chamonix, France(© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_FR-CA5212584900_UHD.jpg)
+Les eaux des lacs des Chéserys forment un miroir naturel reflétant les sommets déchiquetés du massif du Mont Blanc qui domine Chamonix, en France. Faisant partie des Alpes, ce massif s’étend à la frontière de la France, de l’Italie et de la Suisse, et tire son nom du mont Blanc, son plus haut sommet culminant à environ 4 810 mètres. Téléphériques et sentiers de randonnée permettent d’admirer ce paysage sous différents angles, notamment depuis les hauteurs des lacs des Chéserys. Par temps clair et calme, leurs eaux transforment l’horizon montagneux en un reflet étincelant, comme l’illustre l’image du jour.
 
 # Recent 7 Days
 |  |  |  |
 |:---:|:---:|:---:|
-| ![](https://www.bing.com/th?id=OHR.TreeLions_FR-CA0433981926_400x240.jpg "Sieste du Nouvel An") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_FR-CA4844778718_400x240.jpg "Bye-bye 2026 !") 2026-12-31 | ![](https://www.bing.com/th?id=OHR.CastleCalascio_FR-CA4677496295_400x240.jpg "Une forteresse dans le ciel") 2026-12-30 |
-| ![](https://www.bing.com/th?id=OHR.BoholHills_FR-CA4501201264_400x240.jpg "À la découverte des Chocolate Hills") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-CA1015645364_400x240.jpg "Sculpté dans le grès") 2026-12-28 | ![](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-CA4131798941_400x240.jpg "Là où naissent les icebergs") 2026-12-27 |
-| ![](https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-CA3936689553_400x240.jpg "Une bouffée d'air frais") 2026-12-26 |  |  |
+| ![](https://www.bing.com/th?id=OHR.BlancMassif_FR-CA5212584900_400x240.jpg "Entre grandeur et reflets") 2027-01-02 | ![](https://www.bing.com/th?id=OHR.TreeLions_FR-CA0433981926_400x240.jpg "Sieste du Nouvel An") 2027-01-01 | ![](https://www.bing.com/th?id=OHR.LondonNYE_FR-CA4844778718_400x240.jpg "Bye-bye 2026 !") 2026-12-31 |
+| ![](https://www.bing.com/th?id=OHR.CastleCalascio_FR-CA4677496295_400x240.jpg "Une forteresse dans le ciel") 2026-12-30 | ![](https://www.bing.com/th?id=OHR.BoholHills_FR-CA4501201264_400x240.jpg "À la découverte des Chocolate Hills") 2026-12-29 | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-CA1015645364_400x240.jpg "Sculpté dans le grès") 2026-12-28 |
+| ![](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-CA4131798941_400x240.jpg "Là où naissent les icebergs") 2026-12-27 |  |  |
 
 # History
 [2027-01](../archives/wallpaper/fr-CA/w_2027_01.md)
